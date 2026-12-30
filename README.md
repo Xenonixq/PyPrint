@@ -26,6 +26,6 @@ dependencies {
 
 ## Usage
 
-```
+```java
 import static pp.pyprint.print;
 ```
