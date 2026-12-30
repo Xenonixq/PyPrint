@@ -6,7 +6,7 @@
 
 1. Add the JitPack repository to `settings.gradle`:
 
-```
+```groovy
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
@@ -18,7 +18,7 @@ dependencyResolutionManagement {
 
 2. Add the dependency to `build.gradle`:
 
-```
+```groovy
 dependencies {
     implementation 'com.github.Xenonixq:PyPrint:1.0'
 }
